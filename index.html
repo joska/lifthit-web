@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LiftHit — Log your powerlifting progress</title>
-  <meta name="description" content="LiftHit is a focused 1RM tracker for powerlifters. Log your lifts, plan percentage-based sets, and watch your strength climb.">
+  <meta name="description" content="LiftHit is a focused 1RM tracker for powerlifters. Enter your one-rep max, get every working set, and watch your strength climb on iPhone and Apple Watch.">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" href="img/icon.png">
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-6NW1G04Z63"></script>
   <script>
@@ -16,146 +18,168 @@
     gtag('config', 'G-6NW1G04Z63');
   </script>
 </head>
-<body class="bg-neutral-950 text-neutral-100 antialiased font-sans selection:bg-[#E8409A]/30 selection:text-white">
+<body>
 
-  <header class="relative overflow-hidden">
-    <div aria-hidden="true" class="absolute inset-0 -z-10">
-      <div class="absolute -top-40 -left-40 h-[40rem] w-[40rem] rounded-full bg-[#E8409A]/25 blur-3xl"></div>
-      <div class="absolute -top-20 -right-40 h-[40rem] w-[40rem] rounded-full bg-[#7B3DBF]/25 blur-3xl"></div>
-    </div>
-
-    <div class="mx-auto max-w-5xl px-6 pt-12 pb-24 sm:pt-20 sm:pb-32">
-      <div class="flex items-center gap-4">
-        <img src="img/icon.png" alt="LiftHit icon" class="h-14 w-14 rounded-2xl shadow-lg shadow-[#E8409A]/30 sm:h-16 sm:w-16">
-        <span class="text-2xl font-bold tracking-tight sm:text-3xl">LiftHit</span>
-      </div>
-
-      <h1 class="mt-12 text-4xl font-bold tracking-tight sm:text-6xl">
-        Log your powerlifting<br>
-        <span class="bg-gradient-to-br from-[#E8409A] via-[#7B3DBF] to-[#3E9ACC] bg-clip-text text-transparent">progress.</span>
-      </h1>
-
-      <p class="mt-6 max-w-2xl text-lg text-neutral-300 sm:text-xl">
-        The powerlifting calculator that lives on your screen. Log your 1RM, plan your sets by percentage, track your progress. Simple and fast.
-      </p>
-
-      <div class="mt-10 flex flex-wrap gap-4">
-        <a href="#features" class="inline-flex items-center justify-center rounded-full bg-gradient-to-br from-[#E8409A] via-[#7B3DBF] to-[#3E9ACC] px-6 py-3 text-base font-semibold text-white shadow-lg shadow-[#E8409A]/30 transition hover:opacity-95">
-          See features
-        </a>
-        <a href="#support" class="hidden sm:inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-base font-semibold text-neutral-100 transition hover:bg-white/5">
-          Get support
-        </a>
-        <a href="https://apps.apple.com/app/id6766266276" class="group relative inline-block h-11 cursor-pointer">
-          <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="Download on the App Store" class="h-11 transition-opacity duration-300 group-hover:opacity-0">
-          <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" alt="" aria-hidden="true" class="absolute inset-0 h-11 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-        </a>
-      </div>
-    </div>
+  <header class="topbar">
+    <a class="brand" href="#top"><img src="img/icon.png" alt="" width="32" height="32">LiftHit</a>
+    <nav aria-label="Main">
+      <a class="navlink" href="#features">Features</a>
+      <a class="navlink" href="#premium">Premium</a>
+      <a class="navlink" href="#support">Support</a>
+      <a class="button" href="https://apps.apple.com/app/id6766266276">Get the app</a>
+    </nav>
   </header>
 
-  <section id="features" class="mx-auto max-w-6xl space-y-24 px-6 py-20 sm:space-y-32 sm:py-28">
+  <main id="top">
+    <div class="story">
 
-    <div class="grid items-center gap-12 md:grid-cols-2">
-      <div class="md:order-2">
-        <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Built around your lifts</h2>
-        <p class="mt-6 text-lg text-neutral-300">
-          Deadlift, squat, bench, press — or add your own. Hide what you don't train. Keep only what matters. LiftHit tracks your sets and keeps your one-rep max up to date. You just lift.
-        </p>
-      </div>
-      <div class="md:order-1 flex justify-center">
-        <img src="img/1.jpg" alt="LiftHit exercise list" loading="lazy" class="w-full max-w-xs rounded-[2.5rem] ring-1 ring-white/10 shadow-2xl shadow-[#E8409A]/20">
-      </div>
-    </div>
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <h1>Know what to&nbsp;load.</h1>
+          <p class="lead">Enter your one-rep max. Get every working set.</p>
+          <a class="badge" href="https://apps.apple.com/app/id6766266276">
+            <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="Download on the App Store" width="162" height="54">
+            <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" alt="" width="162" height="54">
+          </a>
+          <p class="note">Free to download. <span>For iPhone with iOS&nbsp;26 or later.</span></p>
+        </div>
+        <div class="shot shot-start">
+          <i class="plate plate-small" aria-hidden="true"></i>
+          <i class="plate plate-big" aria-hidden="true"></i>
+          <div class="phone"><img src="img/app/today.webp" width="780" height="1695" alt="The Today screen: four squat sets worked out from a 140 kg one-rep max, two of them checked off, the third open at 112.5 kg, 80%."></div>
+        </div>
+      </section>
 
-    <div class="grid items-center gap-12 md:grid-cols-2">
-      <div>
-        <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Train by the numbers</h2>
-        <p class="mt-6 text-lg text-neutral-300">
-          Dial in your intensity. Percentage-based sets from 50% to 105%, calculated instantly. No guesswork, no math.
-        </p>
-      </div>
-      <div class="flex justify-center">
-        <img src="img/2.jpg" alt="LiftHit set calculator" loading="lazy" class="w-full max-w-xs rounded-[2.5rem] ring-1 ring-white/10 shadow-2xl shadow-[#5A4DC2]/20">
-      </div>
-    </div>
+      <section id="features" class="wrap trio">
+        <article>
+          <h2>Check it off.<br>Keep li<span class="f">f</span>ting.</h2>
+          <p>The next set stays in reach on every tab.</p>
+          <div class="shot">
+            <div class="phone"><img src="img/app/today-folded.webp" width="780" height="1695" loading="lazy" alt="The Today screen with all exercises folded."></div>
+            <img class="pop pop-next" src="img/app/next-set.webp" width="1196" height="146" loading="lazy" alt="The next-set bar: 112.5 kg × 5, squat, set 3 of 4, with a button to check it off.">
+          </div>
+        </article>
+        <article>
+          <h2>See the work<br>add up.</h2>
+          <p>Your heaviest sets, week after week.</p>
+          <div class="shot">
+            <div class="phone"><img src="img/app/progress.webp" width="780" height="1695" loading="lazy" alt="The Progress screen: a chart of the heaviest sets of four lifts over five weeks, above a journal of past sessions."></div>
+          </div>
+        </article>
+        <article>
+          <h2>Your li<span class="f">f</span>ts,<br>your list.</h2>
+          <p>Add any exercise. Hide the ones you’re not training.</p>
+          <div class="shot shot-end">
+            <div class="phone"><img src="img/app/new-exercise.webp" width="780" height="1695" loading="lazy" alt="Adding a Romanian deadlift, with a choice of colors and icons."></div>
+            <i class="plate plate-big" aria-hidden="true"></i>
+            <i class="plate plate-small" aria-hidden="true"></i>
+          </div>
+        </article>
+      </section>
 
-    <div class="grid items-center gap-12 md:grid-cols-2">
-      <div class="md:order-2">
-        <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Never miss a PR</h2>
-        <p class="mt-6 text-lg text-neutral-300">
-          Keep track of your journey. Every personal record sits right alongside the moment you hit it.
-        </p>
-      </div>
-      <div class="md:order-1 flex justify-center">
-        <img src="img/3.jpg" alt="LiftHit personal records" loading="lazy" class="w-full max-w-xs rounded-[2.5rem] ring-1 ring-white/10 shadow-2xl shadow-[#E8409A]/20">
-      </div>
-    </div>
+      <section id="premium" class="wrap premium">
+        <div class="premium-head">
+          <h2>LiftHit Premium</h2>
+          <p class="lead">One purchase, no subscription. Your first five board scans and five session notes are free.</p>
+        </div>
 
-    <div class="grid items-center gap-12 md:grid-cols-2">
-      <div>
-        <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Watch yourself get stronger</h2>
-        <p class="mt-6 text-lg text-neutral-300">
-          See your one-rep max history and training volume over the past weeks with clean, at-a-glance charts.
-        </p>
-      </div>
-      <div class="flex justify-center">
-        <img src="img/4.jpg" alt="LiftHit progress charts" loading="lazy" class="w-full max-w-xs rounded-[2.5rem] ring-1 ring-white/10 shadow-2xl shadow-[#3E9ACC]/20">
-      </div>
-    </div>
+        <article class="panel panel-scan">
+          <div class="panel-copy">
+            <h3>Snap the board.</h3>
+            <p>Today’s sets, filled in from a photo.</p>
+          </div>
+          <div class="board"><img src="img/app/board.webp" width="1200" height="720" loading="lazy" alt="A gym whiteboard: squat 4x5 80%, bench 3x5 75%, deadlift 2x3 85%."></div>
+          <div class="phone"><img src="img/app/scan.webp" width="780" height="1695" loading="lazy" alt="The scanned board as a list of sets: squat, four sets of 5 reps at 80%, 112.5 kg."></div>
+        </article>
 
-  </section>
+        <article class="panel panel-watch">
+          <div class="panel-copy">
+            <h3>Train from<br>your wrist.</h3>
+            <p>Today’s sets, on your Apple Watch.</p>
+          </div>
+          <div class="watch"><img src="img/app/watch.webp" width="416" height="496" loading="lazy" alt="Apple Watch showing squat, 112.5 kg, 5 reps, set 3 of 4, and a Done button."></div>
+        </article>
 
-  <section class="border-y border-white/5 bg-white/[0.02]">
-    <div class="mx-auto max-w-3xl px-6 py-20 text-center">
-      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">For athletes who'd rather lift than log.</h2>
-      <p class="mt-6 text-lg text-neutral-300">
-        LiftHit is a focused weight calculator for powerlifters and strength athletes. Enter your one-rep maxes for the big lifts, and LiftHit instantly calculates every percentage-based working set. Supports kg and lbs. Data stays on your device — no account required.
-      </p>
-      <div class="mt-8 flex justify-center">
-        <a href="https://apps.apple.com/app/id6766266276" class="group relative inline-block h-11 cursor-pointer">
-          <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="Download on the App Store" class="h-11 transition-opacity duration-300 group-hover:opacity-0">
-          <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" alt="" aria-hidden="true" class="absolute inset-0 h-11 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+        <article class="panel panel-goals">
+          <div class="panel-copy">
+            <h3>Pick a number.<br>Go get it.</h3>
+            <p>Set a goal for any lift and close the gap.</p>
+          </div>
+          <div class="shot">
+            <div class="phone"><img src="img/app/goals.webp" width="780" height="1695" loading="lazy" alt="The One-rep max screen with a goal for each lift, for example deadlift 180 kg, 20 kg to go."></div>
+            <img class="pop pop-goal" src="img/app/goal-reached.webp" width="1200" height="240" loading="lazy" alt="Bench press, 100 kg: goal reached.">
+          </div>
+        </article>
+
+        <article class="panel panel-notes">
+          <div class="panel-copy">
+            <h3>Remember how it&nbsp;felt.</h3>
+            <p>Session notes, next to the weights you lifted.</p>
+          </div>
+          <img class="journal" src="img/app/journal.webp" width="1224" height="976" loading="lazy" alt="Three journal entries. The first reads: Squats moved fast. Belt from 80% up.">
+        </article>
+      </section>
+
+      <section class="closing wrap">
+        <div class="barbell">
+          <i class="plate" aria-hidden="true"></i><i class="plate" aria-hidden="true"></i><i class="plate" aria-hidden="true"></i><i class="plate" aria-hidden="true"></i>
+          <h2>You<br>just li<span class="f">f</span>t.</h2>
+          <i class="plate" aria-hidden="true"></i><i class="plate" aria-hidden="true"></i><i class="plate" aria-hidden="true"></i><i class="plate" aria-hidden="true"></i>
+        </div>
+        <p class="lead">Kilograms or pounds. No account. Your data stays with you.</p>
+        <a class="badge" href="https://apps.apple.com/app/id6766266276">
+          <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="Download on the App Store" width="162" height="54" loading="lazy">
+          <img src="img/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" alt="" width="162" height="54" loading="lazy">
         </a>
-      </div>
+      </section>
+
     </div>
-  </section>
 
-  <section id="support" class="mx-auto max-w-3xl px-6 py-20 sm:py-28">
-    <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Support</h2>
-    <p class="mt-4 text-lg text-neutral-300">
-      Questions, bug reports, or feature ideas? Email
-      <a href="mailto:lifthit@sekava.dev" class="font-semibold text-[#8B9FE8] underline-offset-4 hover:underline">lifthit@sekava.dev</a>
-      — every message is read.
-    </p>
+    <section id="support" class="sheet">
+      <div class="sheet-inner">
+        <h2>Support</h2>
+        <p class="lead">
+          Questions, bug reports, or feature ideas? Email
+          <a href="mailto:lifthit@sekava.dev">lifthit@sekava.dev</a>. Every message is read.
+        </p>
 
-    <dl class="mt-12 space-y-4">
-      <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
-        <dt class="text-lg font-semibold">Where is my data stored?</dt>
-        <dd class="mt-2 text-neutral-300">On your device, with optional sync through your personal iCloud account. The developer never sees it. No account is needed to use LiftHit.</dd>
+        <div class="card">
+          <details>
+            <summary>What’s free, and what’s in Premium?</summary>
+            <p>Today’s sets, one-rep maxes, your own exercises, the progress chart and the journal are free. The Apple Watch app, goals, whiteboard scan and session notes are part of Premium. You can try the scan and the notes five times each before you decide.</p>
+          </details>
+          <details>
+            <summary>I bought LiftHit before it was free. Do I pay again?</summary>
+            <p>No. Premium is yours. Everything stays unlocked and there is nothing to buy.</p>
+          </details>
+          <details>
+            <summary>Why don’t I see the whiteboard scan?</summary>
+            <p>Your iPhone needs to be set to English or Czech. The scan also stays hidden until you enter your first one-rep max.</p>
+          </details>
+          <details>
+            <summary>Where is my data stored?</summary>
+            <p>On your device, with optional sync through your personal iCloud account. The developer never sees it. No account is needed to use LiftHit.</p>
+          </details>
+          <details>
+            <summary>Which units do you support?</summary>
+            <p>Both kilograms and pounds. You can also set the smallest plate available in the settings for precise bar load calculation.</p>
+          </details>
+          <details>
+            <summary>What exercises are supported?</summary>
+            <p>LiftHit comes with built-in support for the big three: bench, deadlift, and squat. And military press, because shoulders. You can add your own exercises too.</p>
+          </details>
+          <details>
+            <summary>Still need help?</summary>
+            <p>Email <a href="mailto:lifthit@sekava.dev">lifthit@sekava.dev</a>. Include your iOS version and a short description of what happened, and you’ll get a reply.</p>
+          </details>
+        </div>
       </div>
-      <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
-        <dt class="text-lg font-semibold">Which units do you support?</dt>
-        <dd class="mt-2 text-neutral-300">Both kilograms and pounds. You can also set the smallest plate available in the settings for precise bar load calculation.</dd>
-      </div>
-      <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
-        <dt class="text-lg font-semibold">What exercises are supported?</dt>
-        <dd class="mt-2 text-neutral-300">LiftHit comes with built-in support for the big three: bench, deadlift, and squat. And military press, because — shoulders. But you can add your own custom exercises too.</dd>
-      </div>
-      <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
-        <dt class="text-lg font-semibold">Still need help?</dt>
-        <dd class="mt-2 text-neutral-300">
-          Email <a href="mailto:lifthit@sekava.dev" class="font-semibold text-[#8B9FE8] underline-offset-4 hover:underline">lifthit@sekava.dev</a>. Include your iOS version and a short description of what happened — you'll get a reply.
-        </dd>
-      </div>
-    </dl>
-  </section>
+    </section>
+  </main>
 
-  <footer class="border-t border-white/5">
-    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-10 text-sm text-neutral-400 sm:flex-row">
-      <p>© 2026 Josef Sekava · Praha, Czechia</p>
-      <a href="files/privacy_policy_en.html" class="hover:text-neutral-200">Privacy Policy</a>
-    </div>
+  <footer>
+    <p>© 2026 Josef Sekava · Praha, Czechia</p>
+    <a href="files/privacy_policy_en.html">Privacy Policy</a>
   </footer>
 
 </body>
